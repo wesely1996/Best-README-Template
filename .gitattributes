@@ -1,0 +1,8 @@
+# Keep LF everywhere: the same files are checked out on Windows and on the Linux CI.
+* text=auto eol=lf
+*.ico  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.webp binary

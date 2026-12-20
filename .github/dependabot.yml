@@ -1,0 +1,10 @@
+version: 2
+updates:
+  # Add an entry for the project's package manager (npm, gradle, pip, ...) once it has one.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ['*']
