@@ -1,0 +1,24 @@
+# Build output
+build/
+dist/
+out/
+coverage/
+
+# Dependencies
+node_modules/
+__pycache__/
+.venv/
+
+# Local and secret files
+.env
+.env.*
+!.env.example
+*.pem
+*.keystore
+*.jks
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
